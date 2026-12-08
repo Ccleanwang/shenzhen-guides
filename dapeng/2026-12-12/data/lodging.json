@@ -1,0 +1,387 @@
+[
+  {
+    "area": "葵涌",
+    "name": "和颐至尚",
+    "address": "广东深圳大鹏新区葵涌金业大道33号",
+    "coords": [
+      22.626315,
+      114.427302
+    ],
+    "room": "雅致双床",
+    "price": 278,
+    "bed": 1.2,
+    "stock": "剩3间",
+    "meal": "无早",
+    "parking": "专属停车场 免费",
+    "front": "24小时营业",
+    "cancel": "12月11日18:00",
+    "url": "https://hotels.ctrip.com/hotels/detail/?hotelId=82364139&cityId=30&checkIn=2026-12-11&checkOut=2026-12-12&adult=4&crn=2",
+    "images": [
+      {
+        "src": "https://dimg04.c-ctrip.com/images/0201j1200094ruu5b0A54_W_1280_853_R5_Q70.jpg",
+        "caption": "和颐至尚 · 携程酒店相册 1"
+      },
+      {
+        "src": "https://dimg04.c-ctrip.com/images/0202n1200094o261s28FF_W_1280_853_R5_Q70.jpg",
+        "caption": "和颐至尚 · 携程酒店相册 2"
+      },
+      {
+        "src": "https://dimg04.c-ctrip.com/images/0206a1200094m1cpnEE4E_W_1280_853_R5_Q70.jpg",
+        "caption": "和颐至尚 · 携程酒店相册 3"
+      }
+    ]
+  },
+  {
+    "area": "大鹏中心",
+    "name": "维斯登主题公寓",
+    "address": "广东深圳龙岗区大鹏街道佳兆业假日广场住宅区2栋A单元323房",
+    "coords": [
+      22.594341,
+      114.472908
+    ],
+    "room": "相遇地中海豪华双床",
+    "price": 247,
+    "bed": 1.8,
+    "stock": "剩2间",
+    "meal": "无早",
+    "parking": "公共停车场 每天¥10",
+    "front": "24小时营业",
+    "cancel": "12月9日18:00",
+    "url": "https://hotels.ctrip.com/hotels/detail/?hotelId=34023972&cityId=30&checkIn=2026-12-11&checkOut=2026-12-12&adult=4&crn=2",
+    "images": [
+      {
+        "src": "https://dimg04.c-ctrip.com/images/1mc6z12000dxjx8a2A4C1_W_1280_853_R5_Q70.jpg",
+        "caption": "维斯登主题公寓 · 携程酒店相册 1"
+      },
+      {
+        "src": "https://dimg04.c-ctrip.com/images/1mc3912000dxyo1z5D337_W_1280_853_R5_Q70.jpg",
+        "caption": "维斯登主题公寓 · 携程酒店相册 2"
+      },
+      {
+        "src": "https://dimg04.c-ctrip.com/images/1mc5o12000fqts46688D4_W_1280_853_R5_Q70.jpg",
+        "caption": "维斯登主题公寓 · 携程酒店相册 3"
+      }
+    ]
+  },
+  {
+    "area": "大鹏中心",
+    "name": "丹枫凯丽",
+    "address": "广东深圳大鹏新区大鹏街道中山路1号大鹏汽车站综合楼一层大堂、四至七层",
+    "coords": [
+      22.596516,
+      114.473296
+    ],
+    "room": "高级双床",
+    "price": 261,
+    "bed": 1.35,
+    "stock": "剩4间",
+    "meal": "每间双早",
+    "parking": "停车费用待核",
+    "front": "24小时营业",
+    "cancel": "12月11日18:00",
+    "url": "https://hotels.ctrip.com/hotels/detail/?hotelId=28705829&cityId=30&checkIn=2026-12-11&checkOut=2026-12-12&adult=4&crn=2",
+    "images": [
+      {
+        "src": "https://dimg04.c-ctrip.com/images/0584j12000sqse4baB5C9_W_1280_853_R5_Q70.jpg",
+        "caption": "丹枫凯丽 · 携程酒店相册 1"
+      },
+      {
+        "src": "https://dimg04.c-ctrip.com/images/1mc4m12000sj15e0l648A_W_1280_853_R5_Q70.png",
+        "caption": "丹枫凯丽 · 携程酒店相册 2"
+      },
+      {
+        "src": "https://dimg04.c-ctrip.com/images/1mc4l12000sj168fbCCB2_W_1280_853_R5_Q70.jpg",
+        "caption": "丹枫凯丽 · 携程酒店相册 3"
+      }
+    ]
+  },
+  {
+    "area": "大鹏中心",
+    "name": "佳兆业可域精选",
+    "address": "广东深圳大鹏新区大鹏街道迎宾北路佳兆业广场4栋2座",
+    "coords": [
+      22.594966,
+      114.474029
+    ],
+    "room": "客享高级双床",
+    "price": 371,
+    "bed": 1.2,
+    "stock": "可订，未显示余量",
+    "meal": "无早",
+    "parking": "公共停车场 免费",
+    "front": "24小时营业",
+    "cancel": "12月11日18:00",
+    "url": "https://hotels.ctrip.com/hotels/detail/?hotelId=6314214&cityId=30&checkIn=2026-12-11&checkOut=2026-12-12&adult=4&crn=2",
+    "images": [
+      {
+        "src": "https://dimg04.c-ctrip.com/images/1mc3s12000m92g8sl4EC9_W_1280_853_R5_Q70.jpg",
+        "caption": "佳兆业可域精选 · 携程酒店相册 1"
+      },
+      {
+        "src": "https://dimg04.c-ctrip.com/images/1mc3f12000md2wsgg1D0B_W_1280_853_R5_Q70.jpg",
+        "caption": "佳兆业可域精选 · 携程酒店相册 2"
+      },
+      {
+        "src": "https://dimg04.c-ctrip.com/images/1mc3t12000m92frqg06BD_W_1280_853_R5_Q70.jpg",
+        "caption": "佳兆业可域精选 · 携程酒店相册 3"
+      }
+    ]
+  },
+  {
+    "area": "南澳",
+    "name": "南畔湾",
+    "address": "广东深圳大鹏新区南澳企沙下路1-2号",
+    "coords": [
+      22.53726,
+      114.484818
+    ],
+    "room": "临窗听海双床",
+    "price": 249,
+    "bed": 1.2,
+    "stock": "剩2间",
+    "meal": "无早",
+    "parking": "专属停车场 免费",
+    "front": "24小时营业",
+    "cancel": "12月11日18:00",
+    "url": "https://hotels.ctrip.com/hotels/detail/?hotelId=72292035&cityId=30&checkIn=2026-12-11&checkOut=2026-12-12&adult=4&crn=2",
+    "images": [
+      {
+        "src": "https://dimg04.c-ctrip.com/images/1mc5v12000qs3gx3a933D_W_1280_853_R5_Q70.jpg",
+        "caption": "南畔湾 · 携程酒店相册 1"
+      },
+      {
+        "src": "https://dimg04.c-ctrip.com/images/1mc1812000qs3fv8iC546_W_1280_853_R5_Q70.jpg",
+        "caption": "南畔湾 · 携程酒店相册 2"
+      },
+      {
+        "src": "https://dimg04.c-ctrip.com/images/1mc5o12000qs3g9js5FDB_W_1280_853_R5_Q70.jpg",
+        "caption": "南畔湾 · 携程酒店相册 3"
+      }
+    ]
+  },
+  {
+    "area": "南澳",
+    "name": "海景银滩",
+    "address": "广东深圳龙岗区南澳街道南隆社区海滨南路33号E18栋",
+    "coords": [
+      22.538073,
+      114.483744
+    ],
+    "room": "邻海舒心双床（无窗）",
+    "price": 234,
+    "bed": 1.2,
+    "stock": "剩3间",
+    "meal": "无早",
+    "parking": "公共停车场 免费",
+    "front": "24小时营业",
+    "cancel": "12月11日18:00",
+    "url": "https://hotels.ctrip.com/hotels/detail/?hotelId=94211198&cityId=30&checkIn=2026-12-11&checkOut=2026-12-12&adult=4&crn=2",
+    "images": [
+      {
+        "src": "https://dimg04.c-ctrip.com/images/1mc7112000q6q26s262A7_W_1280_853_R5_Q70.jpg",
+        "caption": "海景银滩 · 携程酒店相册 1"
+      },
+      {
+        "src": "https://dimg04.c-ctrip.com/images/1mc3o12000q6gnn451C17_W_1280_853_R5_Q70.jpg",
+        "caption": "海景银滩 · 携程酒店相册 2"
+      },
+      {
+        "src": "https://dimg04.c-ctrip.com/images/1mc3h12000hdbhn0jAFB2_W_1280_853_R5_Q70.jpg",
+        "caption": "海景银滩 · 携程酒店相册 3"
+      }
+    ]
+  },
+  {
+    "area": "葵涌",
+    "name": "铂纳斯国际酒店",
+    "address": "广东深圳大鹏新区葵涌街道金岭路8号",
+    "coords": [
+      22.639203,
+      114.422918
+    ],
+    "room": "优享舒适双人房（有窗）",
+    "price": 225,
+    "bed": 1.3,
+    "stock": "剩4间",
+    "meal": "无早",
+    "parking": "专属停车场 免费",
+    "front": "24小时营业",
+    "cancel": "12月11日18:00",
+    "url": "https://hotels.ctrip.com/hotels/detail/?hotelId=2234051&cityId=30&checkIn=2026-12-11&checkOut=2026-12-12&adult=4&crn=2",
+    "images": [
+      {
+        "src": "https://dimg04.c-ctrip.com/images/1mc1712000laztt0k657D_W_1280_853_R5_Q70.jpg",
+        "caption": "铂纳斯国际酒店 · 携程酒店相册 1"
+      },
+      {
+        "src": "https://dimg04.c-ctrip.com/images/200p12000000rmwxgD200_W_1280_853_R5_Q70.jpg",
+        "caption": "铂纳斯国际酒店 · 携程酒店相册 2"
+      },
+      {
+        "src": "https://dimg04.c-ctrip.com/images/200o12000000rmmgt9362_W_1280_853_R5_Q70.jpg",
+        "caption": "铂纳斯国际酒店 · 携程酒店相册 3"
+      }
+    ]
+  },
+  {
+    "area": "葵涌",
+    "name": "7天优品酒店",
+    "address": "广东深圳龙岗区葵涌街道同富裕工业区8号",
+    "coords": [
+      22.632646,
+      114.429607
+    ],
+    "room": "高级双床房（有窗，可吸烟）",
+    "price": 187,
+    "bed": 1.2,
+    "stock": "房量紧张，未显示余量",
+    "meal": "无早",
+    "parking": "专属停车场 免费",
+    "front": "24小时营业",
+    "cancel": "12月11日12:00",
+    "url": "https://hotels.ctrip.com/hotels/detail/?hotelId=114398943&cityId=30&checkIn=2026-12-11&checkOut=2026-12-12&adult=4&crn=2",
+    "images": [
+      {
+        "src": "https://dimg04.c-ctrip.com/images/0202p12000cjrf7wl1045_W_1280_853_R5_Q70.jpg",
+        "caption": "7天优品酒店 · 携程酒店相册 1"
+      },
+      {
+        "src": "https://dimg04.c-ctrip.com/images/0203d12000cjq46hnA49B_W_1280_853_R5_Q70.jpg",
+        "caption": "7天优品酒店 · 携程酒店相册 2"
+      },
+      {
+        "src": "https://dimg04.c-ctrip.com/images/0203y12000cjrdult3A33_W_1280_853_R5_Q70.jpg",
+        "caption": "7天优品酒店 · 携程酒店相册 3"
+      }
+    ]
+  },
+  {
+    "area": "南澳",
+    "name": "大鹏南澳智选假日",
+    "address": "广东深圳龙岗区南澳街道南渔社区海港路19号101",
+    "coords": [
+      22.533056,
+      114.49196
+    ],
+    "room": "高级双床房（街景）",
+    "price": 472,
+    "bed": 1.2,
+    "stock": "可订，未显示余量",
+    "meal": "每间双早",
+    "parking": "停车费用待核",
+    "front": "24小时营业",
+    "cancel": "12月11日18:00",
+    "url": "https://hotels.ctrip.com/hotels/detail/?hotelId=134349783&cityId=30&checkIn=2026-12-11&checkOut=2026-12-12&adult=4&crn=2",
+    "images": [
+      {
+        "src": "https://dimg04.c-ctrip.com/images/1mc3x12000sapncn4AF0F_W_1280_853_R5_Q70.jpg",
+        "caption": "大鹏南澳智选假日 · 携程酒店相册 1"
+      },
+      {
+        "src": "https://dimg04.c-ctrip.com/images/1mc1r12000sapromnC909_W_1280_853_R5_Q70.jpg",
+        "caption": "大鹏南澳智选假日 · 携程酒店相册 2"
+      },
+      {
+        "src": "https://dimg04.c-ctrip.com/images/1mc4512000saq7kpt3C97_W_1280_853_R5_Q70.jpg",
+        "caption": "大鹏南澳智选假日 · 携程酒店相册 3"
+      }
+    ]
+  },
+  {
+    "area": "南澳",
+    "name": "白房子海景美宿",
+    "address": "广东深圳龙岗区水头沙银沙路3号7室",
+    "coords": [
+      22.547467,
+      114.479572
+    ],
+    "room": "见海庭院海景双床房",
+    "price": 439,
+    "bed": 1.2,
+    "stock": "剩2间",
+    "meal": "无早",
+    "parking": "专属停车场 免费",
+    "front": "24小时营业",
+    "cancel": "订单确认后30分钟内",
+    "url": "https://hotels.ctrip.com/hotels/detail/?hotelId=92374601&cityId=30&checkIn=2026-12-11&checkOut=2026-12-12&adult=4&crn=2",
+    "images": [
+      {
+        "src": "https://dimg04.c-ctrip.com/images/0205412000a9z50a812D1_W_1280_853_R5_Q70.jpg",
+        "caption": "白房子海景美宿 · 携程酒店相册 1"
+      },
+      {
+        "src": "https://dimg04.c-ctrip.com/images/1mc5q12000bernbal25C6_W_1280_853_R5_Q70.jpg",
+        "caption": "白房子海景美宿 · 携程酒店相册 2"
+      },
+      {
+        "src": "https://dimg04.c-ctrip.com/images/1mc0w12000bernbeaADC0_W_1280_853_R5_Q70.jpg",
+        "caption": "白房子海景美宿 · 携程酒店相册 3"
+      }
+    ]
+  },
+  {
+    "name": "柏也酒店",
+    "area": "大鹏中心",
+    "address": "广东深圳龙岗区岭南路67号KPR佳兆业广场住宅区一栋102号",
+    "coords": [
+      22.59503,
+      114.473543
+    ],
+    "room": "豪华投影双床房（部分有窗）",
+    "price": 233,
+    "bed": 1.2,
+    "meal": "无早",
+    "stock": "剩3间",
+    "cancel": "12月11日18:00",
+    "parking": "公共停车场 每天¥10",
+    "front": "时段待核",
+    "url": "https://hotels.ctrip.com/hotels/detail/?hotelId=133095452&cityId=30&checkIn=2026-12-11&checkOut=2026-12-12&adult=4&crn=2",
+    "images": [
+      {
+        "src": "https://dimg04.c-ctrip.com/images/1mc6412000qoxnm830F8A_W_1280_853_R5_Q70.jpg",
+        "caption": "柏也酒店 · 携程酒店相册 1"
+      },
+      {
+        "src": "https://dimg04.c-ctrip.com/images/1mc7412000qncp1ylB559_W_1280_853_R5_Q70.jpg",
+        "caption": "柏也酒店 · 携程酒店相册 2"
+      },
+      {
+        "src": "https://dimg04.c-ctrip.com/images/1mc4d12000qoxir5fFDF6_W_1280_853_R5_Q70.jpg",
+        "caption": "柏也酒店 · 携程酒店相册 3"
+      }
+    ]
+  },
+  {
+    "name": "富鹏商务宾馆",
+    "area": "大鹏中心",
+    "address": "广东深圳大鹏新区大鹏镇鹏新东路1号",
+    "coords": [
+      22.593663,
+      114.476831
+    ],
+    "room": "优享·致雅双床房（有窗）",
+    "price": 162,
+    "bed": 1.5,
+    "meal": "无早",
+    "stock": "剩3间",
+    "cancel": "12月11日20:00",
+    "parking": "停车费用待核",
+    "front": "24小时营业",
+    "url": "https://hotels.ctrip.com/hotels/detail/?hotelId=1207166&cityId=30&checkIn=2026-12-11&checkOut=2026-12-12&adult=4&crn=2",
+    "images": [
+      {
+        "src": "https://dimg04.c-ctrip.com/images/1mc5y12000loxt2ty8CF1_W_1280_853_R5_Q70.jpg",
+        "caption": "富鹏商务宾馆 · 携程酒店相册 1"
+      },
+      {
+        "src": "https://dimg04.c-ctrip.com/images/1mc3m12000loy4j5w1C35_W_1280_853_R5_Q70.jpg",
+        "caption": "富鹏商务宾馆 · 携程酒店相册 2"
+      },
+      {
+        "src": "https://dimg04.c-ctrip.com/images/1mc3a12000loy7mt1F0F7_W_1280_853_R5_Q70.jpg",
+        "caption": "富鹏商务宾馆 · 携程酒店相册 3"
+      }
+    ]
+  }
+]
+

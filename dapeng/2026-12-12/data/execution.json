@@ -1,0 +1,551 @@
+{
+  "meta": {
+    "updatedAt": "2026-12-07",
+    "note": "公开资料不等于当天已确认；餐饮评分、月售、距离和配送时段为 2026-12-07 美团外卖口径，不等于到店信息。本轮未进行电话或现场核验。"
+  },
+  "plans": {
+    "plan1": {
+      "title": "方案一｜杨梅坑—鹿嘴",
+      "summary": "下午约 2 小时｜接驳＋步行｜强度较高",
+      "duration": "下午核心游览约 2 小时，另计驾驶、停车和往返接驳",
+      "items": [
+        {
+          "label": "强度",
+          "value": "高强度海岸穿越后，再跨片区驾驶和接驳"
+        },
+        {
+          "label": "停车／取车",
+          "value": "车辆停杨梅坑 P1 停车场（东山鹿嘴旅游区主停车场），游览结束后回原处取车"
+        },
+        {
+          "label": "餐饮／补给",
+          "value": "返回 P1 后：长顺海鲜为地图已核候选；煲正点煲仔饭为美团已核简餐候选（约 340 米，地图待复核）；天福便利店约 435 米（外卖口径，地图待复核）。"
+        },
+        {
+          "label": "开放条件",
+          "value": "鹿嘴接驳须确认当天可进也可返；海况或现场管理优先"
+        },
+        {
+          "label": "待确认",
+          "value": "P1 余位、餐厅营业、鹿嘴返程接驳"
+        }
+      ],
+      "notes": [
+        "共同段进度明显落后时，不通过赶路或压缩休息保鹿嘴。",
+        "鹿嘴接驳异常时，可取消鹿嘴，在杨梅坑短停或直接晚餐返程。",
+        "完整规划时间轴继续保留在调研文档，不在地图中显示逐点到达时刻。"
+      ],
+      "contactIds": [
+        "luzui"
+      ]
+    },
+    "plan2": {
+      "title": "方案二｜月亮湾—海贝湾",
+      "summary": "约 1.5—2 小时｜滨海散步｜强度较低",
+      "duration": "下午游览约 1.5—2 小时，另计驾驶、停车和片区接驳",
+      "items": [
+        {
+          "label": "强度",
+          "value": "共同穿越后，以低强度滨海散步和晚餐收尾"
+        },
+        {
+          "label": "停车／取车",
+          "value": "优先停水头沙—月亮湾片区游客中心停车场，换穿梭巴士，返回原处取车"
+        },
+        {
+          "label": "餐饮／补给",
+          "value": "月亮湾麦当劳地址与美团分店可对应；711 苫也办公楼店约 827 米（外卖口径，地图待复核）。金浪与海贝湾 7-Eleven 仅作资料候选。"
+        },
+        {
+          "label": "开放条件",
+          "value": "无明确开放条件"
+        },
+        {
+          "label": "待确认",
+          "value": "游客中心停车、公共厕所开放及当天巴士"
+        }
+      ],
+      "notes": [
+        "巴士不合适时缩短为单点游览，不默认疲劳状态下长距离步行。",
+        "海贝湾不作为唯一餐饮保障点，先看明码标价和等位情况。",
+        "完整规划时间轴继续保留在调研文档，不在地图中显示逐点到达时刻。"
+      ],
+      "contactIds": [
+        "nanaoVisitor"
+      ]
+    }
+  },
+  "points": {
+    "dongchong": {
+      "visitSummary": "在进东涌前备齐饮水和路粮。出发前确认穿越线路开放、入口位置和登记要求。",
+      "opening": "无明确开放条件",
+      "openingStatus": "",
+      "parking": "当前不在东涌停车；若改变策略，可导航“东涌红树林湿地园停车场（P1）”，但须另安排从西涌返回东涌取车。",
+      "services": [
+        {
+          "name": "清晨饮水与路粮",
+          "detail": "主要饮水和路粮在进东涌前备齐；当前门店均未完成地图位置与清晨到店营业双确认。",
+          "status": "执行建议｜不依赖临时找店"
+        },
+        {
+          "name": "66 の茶（奶茶·咖啡·小吃）",
+          "detail": "东涌社区店仔村 6 号 101；美团 4.6 分、月售 9，距红树林定位约 418 米，支持自取；配送时间 08:30—16:00。",
+          "status": "美团已核｜地图及清晨到店待复核",
+          "links": [
+            {
+              "name": "美团商户页",
+              "url": "https://h5.waimai.meituan.com/waimai/mindex/menu?initialLat=22.492682&initialLng=114.573467&poi_id_str=Hqu0frcFUCeYDJ4JU-AsvgI&source=searchresult"
+            }
+          ]
+        },
+        {
+          "name": "美宜佳（穿越民宿粤 41030 店）",
+          "detail": "美团 4.2 分、月售 53，距红树林定位约 943 米；详细地址与地图 POI 待复核。",
+          "status": "美团已核｜地址与地图待复核",
+          "links": [
+            {
+              "name": "美团商户页",
+              "url": "https://cactivityapi-sc.waimai.meituan.com/h5/sub-trade/restaurant/restaurant?source=searchresult&poi_id_str=LhrpXGe_YipezaPGUijckAI&initialLng=114.573467&initialLat=22.492682"
+            }
+          ]
+        },
+        {
+          "name": "吉友·精选超市（东涌店）",
+          "detail": "美团 4.3 分、月售 60，距红树林定位约 705 米；详细地址与地图 POI 待复核。",
+          "status": "外卖检索候选｜地址与地图待复核",
+          "links": [
+            {
+              "name": "美团定位检索",
+              "url": "https://h5.waimai.meituan.com/waimai/mindex/searchresults?queryType=12002&keyword=%E4%BE%BF%E5%88%A9%E5%BA%97&entranceId=0&qwTypeId=11002&mode=search&initialLat=22.492682&initialLng=114.573467"
+            }
+          ]
+        },
+        {
+          "name": "东涌社区工作站公厕",
+          "detail": "Y249（东涌路），作为红树林起点附近候选；清晨开放待确认。",
+          "status": "公开地图资料／开放待确认"
+        },
+        {
+          "name": "公共厕所（东涌沙滩）",
+          "detail": "新豪方东涌海滨酒店附近（东涌路北）；不等同红树林入口，非必要时避免绕行。",
+          "status": "公开地图资料"
+        }
+      ],
+      "contactIds": [
+        "nanao",
+        "dongchong"
+      ]
+    },
+    "observatory": {
+      "visitSummary": "1 人按上午预约时段入馆，另外 3 人在公共区活动。",
+      "opening": "1 人已约上午场；实名、按时段签到，不接受提前入场。指定预警或突发恶劣天气时即时闭园。",
+      "openingStatus": "名额已确认，开放待更新",
+      "parking": "社会车辆不能驶入内部；全队车辆仍停深圳西涌旅游度假区 P7 停车场，预约者与其他成员按公共区和预约区边界活动。",
+      "services": [
+        {
+          "name": "西涌 4 号沙滩入口公共厕所（西涌公厕）",
+          "detail": "位于西涌 4 号沙滩入口片区，建议登山前使用；开放及是否需沙滩票待确认。",
+          "status": "公开资料／开放待确认"
+        },
+        {
+          "name": "饮用水",
+          "detail": "官方要求自带饮用水。",
+          "status": "官方规则"
+        },
+        {
+          "name": "垃圾",
+          "detail": "全区域不设垃圾投放点，垃圾自行带走；不建议在园区进食。",
+          "status": "官方规则"
+        }
+      ],
+      "contactIds": [
+        "observatory"
+      ]
+    },
+    "xichong": {
+      "visitSummary": "穿越结束后在西涌简餐、休整，再回停车处取车。首选 P7，清晨开放和余位待确认。",
+      "opening": "无明确开放条件",
+      "openingStatus": "",
+      "parking": "首选“深圳西涌旅游度假区 P7 停车场”，穿越结束回原处取车；备选为“西涌新屋居民小组停车场”或“西涌山居居民小组大门外侧停车场”。清晨开放、收费和余位待确认。",
+      "services": [
+        {
+          "name": "麦当劳（西涌天文台店）",
+          "detail": "西涌社区海边南门头 30070 号 102 商铺；美团 4.4 分、月售 600+、人均约 ¥30，距 4 号沙滩定位约 322 米；高德电话 0755-28339704。",
+          "status": "双源已核｜沙滩进入条件与当天堂食待确认",
+          "links": [
+            {
+              "name": "高德地图",
+              "url": "https://www.amap.com/place/B0K1JA4RYB"
+            },
+            {
+              "name": "美团商户页",
+              "url": "https://h5.waimai.meituan.com/waimai/mindex/menu?initialLat=22.481683&initialLng=114.549168&poi_id_str=mvQQapXbXMzBMYdtyN6NxAI&source=shoplist"
+            }
+          ]
+        },
+        {
+          "name": "瑞幸咖啡（深圳天文台店）",
+          "detail": "西涌旅游度假区底商；美团 4.5 分、月售 4000+，距 4 号沙滩定位约 331 米；适合饮品和轻食，不替代正餐。",
+          "status": "双源已核｜当天堂食与配送时段分开确认",
+          "links": [
+            {
+              "name": "高德地图",
+              "url": "https://www.amap.com/place/B0KUL7GSZ6"
+            },
+            {
+              "name": "美团商户页",
+              "url": "https://h5.waimai.meituan.com/waimai/mindex/menu?initialLat=22.481683&initialLng=114.549168&poi_id_str=1bpEKo9NCfWn9lCZ1TCqlgI&source=searchresult"
+            }
+          ]
+        },
+        {
+          "name": "24 小时超市（天文台店）",
+          "detail": "美团 4.0 分、月售 100+，距 4 号沙滩定位约 1.5 公里，支持自取；店名不构成当天 24 小时营业承诺。",
+          "status": "美团已核｜地址、地图与营业待复核",
+          "links": [
+            {
+              "name": "美团定位检索",
+              "url": "https://h5.waimai.meituan.com/waimai/mindex/searchresults?queryType=12002&keyword=%E4%BE%BF%E5%88%A9%E5%BA%97&entranceId=0&qwTypeId=11002&mode=search&initialLat=22.481683&initialLng=114.549168"
+            }
+          ]
+        },
+        {
+          "name": "西涌 4 号沙滩入口公共厕所（西涌公厕）",
+          "detail": "位于西涌 4 号沙滩入口片区；开放及是否需沙滩票待确认。",
+          "status": "公开资料／开放待确认"
+        }
+      ],
+      "contactIds": [
+        "xichong",
+        "nanao"
+      ]
+    },
+    "yangmeikeng": {
+      "visitSummary": "车停杨梅坑 P1。去鹿嘴前，先确认当天的返程接驳。",
+      "opening": "景区公开介绍为全天开放；观光车公开资料列出 18:00 停止售往鹿嘴方向车票，高峰可能提前停止发车。",
+      "openingStatus": "接驳待临行确认",
+      "parking": "车辆导航至“杨梅坑 P1 停车场（东山鹿嘴旅游区主停车场）”，再换接驳前往鹿嘴；余位和现场收费以当天公示为准。",
+      "services": [
+        {
+          "name": "长顺海鲜餐厅（杨梅坑店）",
+          "detail": "杨梅坑 52 号商铺杨 28101，公交站旁；高德 4.4 分、34 评价、约 ¥73／人，页面营业 10:30—21:00。下单前确认时价、套餐、停车条件和等位。",
+          "status": "地图已核｜该定位下美团外卖未检索到",
+          "links": [
+            {
+              "name": "高德地图",
+              "url": "https://www.amap.com/place/B0I197WQ4Z"
+            }
+          ]
+        },
+        {
+          "name": "煲正点·煲仔饭（杨梅坑店）",
+          "detail": "杨梅坑村 141-1 号、141-2；美团 4.6 分、月售 500+，距 P1 定位约 340 米，支持自取；配送时间 10:00—22:00。",
+          "status": "美团已核｜地图待复核｜配送时间不等于堂食",
+          "links": [
+            {
+              "name": "美团商户页",
+              "url": "https://h5.waimai.meituan.com/waimai/mindex/menu?initialLat=22.543564&initialLng=114.571092&poi_id_str=UmLot93mUbwMHHB8V8z_BAI&source=searchresult"
+            }
+          ]
+        },
+        {
+          "name": "天福便利店（杨梅坑村 15705 店）",
+          "detail": "美团 4.2 分、月售 46，距 P1 定位约 435 米，支持自取；先核真实门店位置再导航。",
+          "status": "美团已核｜地址与地图待复核",
+          "links": [
+            {
+              "name": "美团定位检索",
+              "url": "https://h5.waimai.meituan.com/waimai/mindex/searchresults?queryType=12002&keyword=%E4%BE%BF%E5%88%A9%E5%BA%97&entranceId=0&qwTypeId=11002&mode=search&initialLat=22.543564&initialLng=114.571092"
+            }
+          ]
+        },
+        {
+          "name": "瑞幸咖啡（杨梅坑度假村店）",
+          "detail": "美团 4.4 分、月售 1000+，距 P1 定位约 239 米；作为饮品备用。",
+          "status": "美团已核｜地图待复核",
+          "links": [
+            {
+              "name": "美团餐饮检索",
+              "url": "https://h5.waimai.meituan.com/waimai/mindex/searchresults?queryType=12002&keyword=%E9%95%BF%E9%A1%BA&entranceId=0&qwTypeId=11002&mode=search&initialLat=22.543564&initialLng=114.571092"
+            }
+          ]
+        },
+        {
+          "name": "杨梅坑停车场公厕",
+          "detail": "南澳东山社区杨梅坑停车场，建议上接驳车前使用；开放待确认。",
+          "status": "公开地图资料／开放待确认"
+        }
+      ],
+      "contactIds": [
+        "luzui"
+      ]
+    },
+    "yueliangwan": {
+      "visitSummary": "优先在水头沙—月亮湾游客中心停车，确认返程接驳后再去海贝湾散步。",
+      "opening": "无明确开放条件",
+      "openingStatus": "",
+      "parking": "优先导航至“深圳市大鹏半岛旅游度假区（水头沙—月亮湾片区）游客中心停车场”，返程原处取车；备用可查询“南澳海港路停车场”。开放、收费和余位待确认。",
+      "services": [
+        {
+          "name": "麦当劳（南澳月亮湾餐厅）",
+          "detail": "海港路 29 号 101 商铺；美团 4.5 分、月售 1000+，距月亮湾广场定位约 1.1 公里；公开地址与美团分店一致。",
+          "status": "公开地址＋美团已核｜高德 POI 待复核",
+          "links": [
+            {
+              "name": "公开地址资料",
+              "url": "http://www.dpxq.gov.cn/ztzl/yhyshj/yszx/content/post_10750099.html"
+            },
+            {
+              "name": "美团商户页",
+              "url": "https://h5.waimai.meituan.com/waimai/mindex/menu?initialLat=22.533965&initialLng=114.489065&poi_id_str=lL22He0ex-ZA_xvLRpywAgI&source=searchresult"
+            }
+          ]
+        },
+        {
+          "name": "711 便利店（苫也办公楼 7593 店）",
+          "detail": "美团 4.4 分、月售 400+，距月亮湾广场定位约 827 米；有关东煮、车仔面和饮料。不是海贝湾 7-Eleven。",
+          "status": "美团已核｜地址与地图待复核",
+          "links": [
+            {
+              "name": "美团商户页",
+              "url": "https://cactivityapi-sc.waimai.meituan.com/h5/sub-trade/restaurant/restaurant?source=searchresult&poi_id_str=xq7PVK2BrZrWXCNozMvvoAI&initialLng=114.489065&initialLat=22.533965"
+            }
+          ]
+        },
+        {
+          "name": "美宜佳（南隆社区粤 37698 店）",
+          "detail": "美团 4.5 分、月售 400+，距月亮湾广场定位约 597 米，支持自取。",
+          "status": "外卖检索候选｜地址与地图待复核",
+          "links": [
+            {
+              "name": "美团定位检索",
+              "url": "https://h5.waimai.meituan.com/waimai/mindex/searchresults?queryType=12002&keyword=%E4%BE%BF%E5%88%A9%E5%BA%97&entranceId=0&qwTypeId=11002&mode=search&initialLat=22.533965&initialLng=114.489065"
+            }
+          ]
+        },
+        {
+          "name": "金浪海鲜全海景餐厅（海贝湾店）",
+          "detail": "公开资料地址为南澳海滨南路 39 号；2024 年报道人均约 ¥117、营业 11:00—22:00，仅作历史参考。",
+          "status": "资料候选｜当天营业、计价与等位待确认｜外卖未检索到",
+          "links": [
+            {
+              "name": "公开资料",
+              "url": "https://feng.ifeng.com/c/8wgVY5lwKor"
+            }
+          ]
+        },
+        {
+          "name": "7-Eleven（海贝湾店）",
+          "detail": "旅行资料指向海贝湾景区内、海滨路 13 号；不能与 711 苫也办公楼店合并。",
+          "status": "资料候选｜地图与本轮美团外卖未核",
+          "links": [
+            {
+              "name": "旅行资料",
+              "url": "https://utravel.com.hk/news/detail/20106069/"
+            }
+          ]
+        },
+        {
+          "name": "南澳月亮湾公共厕所",
+          "detail": "S359 与海滨南路交叉口西南约 190 米；开放状态待确认。",
+          "status": "公开地图资料／开放待确认"
+        }
+      ],
+      "contactIds": [
+        "nanaoVisitor"
+      ]
+    }
+  },
+  "checklist": [
+    {
+      "text": "天文台：1 人上午场；其余 3 人按公共区安排",
+      "status": "已确认",
+      "action": "预约者保存成功记录和本人证件"
+    },
+    {
+      "text": "东西涌开放、准确入口、最早进入和登记要求",
+      "status": "待确认",
+      "action": "12 月 10—11 日咨询南澳办事处"
+    },
+    {
+      "text": "西涌 P7 清晨开放、收费、余位及主备停车点",
+      "status": "待确认",
+      "action": "12 月 11 日咨询西涌旅游区"
+    },
+    {
+      "text": "西涌至东涌 4 人网约车",
+      "status": "待确认",
+      "action": "前一晚约好司机、上车点和联系方式"
+    },
+    {
+      "text": "东涌起点与西涌终点的餐饮、洗手间和补给",
+      "status": "待确认",
+      "action": "至少保留一个不依赖长距离挪车的兜底点"
+    },
+    {
+      "text": "天气、预警、海况和天文台开放状态",
+      "status": "待更新",
+      "action": "12 月 11 日及当天出发前复核"
+    },
+    {
+      "text": "所选下午方案的停车、服务点和返程接驳",
+      "status": "待确认",
+      "action": "离开西涌前确认可进也可返"
+    }
+  ],
+  "contacts": {
+    "110": {
+      "name": "公安报警",
+      "number": "110",
+      "usage": "人身安全、治安及需要警方协助的紧急情况"
+    },
+    "119": {
+      "name": "消防救援",
+      "number": "119",
+      "usage": "火灾及需要消防救援的紧急情况"
+    },
+    "120": {
+      "name": "医疗急救",
+      "number": "120",
+      "usage": "受伤、突发疾病；不因等待景区回复而延误呼叫"
+    },
+    "122": {
+      "name": "交通事故报警",
+      "number": "122",
+      "usage": "道路交通事故；普通拥堵查询不要占用紧急热线"
+    },
+    "nanao": {
+      "name": "南澳办事处",
+      "number": "0755-84425149",
+      "usage": "东西涌线路管理、入口和开放咨询；不是救援电话"
+    },
+    "dongchong": {
+      "name": "东涌海滨浴场",
+      "number": "0755-84420383",
+      "usage": "东涌景区咨询候选；先核对是否受理红树林或穿越问题"
+    },
+    "xichong": {
+      "name": "西涌旅游区",
+      "number": "0755-84310788",
+      "usage": "沙滩开放、停车和景区服务咨询；不保证车位"
+    },
+    "observatory": {
+      "name": "深圳市天文台",
+      "number": "0755-82511677",
+      "usage": "工作时间预约和开放咨询；紧急事故现场求援并拨 110／120"
+    },
+    "nanaoVisitor": {
+      "name": "南澳游客中心",
+      "number": "18127063881",
+      "usage": "停车、穿梭巴士和现场服务咨询；不是救援电话"
+    },
+    "luzui": {
+      "name": "鹿嘴山庄客服中心",
+      "number": "0755-89896088",
+      "usage": "住宿、用餐及相关停车咨询；公共观光车直联电话仍待补"
+    }
+  },
+  "sources": [
+    {
+      "name": "东西涌穿越线管理答复｜大鹏新区政府在线",
+      "url": "https://www.dpxq.gov.cn/hdjlpt/detail?pid=3345885&via=pc"
+    },
+    {
+      "name": "深圳市天文台公众开放参观须知",
+      "url": "https://weather.sz.gov.cn/mobile/qixiangfuwu/tianwenfuwu/yuyuexuzhi/index.html"
+    },
+    {
+      "name": "西涌停车公开资料｜深圳本地宝",
+      "url": "https://m.bendibao.com/show1000807.html"
+    },
+    {
+      "name": "西涌开放与咨询电话｜深圳本地宝",
+      "url": "https://m.bendibao.com/show852248.html"
+    },
+    {
+      "name": "东涌红树林湿地园停车公开资料｜深圳本地宝",
+      "url": "https://m.bendibao.com/show1000798.html"
+    },
+    {
+      "name": "公共厕所（东涌沙滩）｜高德地图",
+      "url": "https://www.amap.com/place/B0I1ZZJC2W"
+    },
+    {
+      "name": "西涌 4 号沙滩入口服务设施｜近期游客资料",
+      "url": "https://hk.trip.com/moments/detail/shenzhen-26-159109280/"
+    },
+    {
+      "name": "东西涌穿越线公厕｜大鹏新区政府在线",
+      "url": "https://www.dpxq.gov.cn/xxgk/xxgk/tadf/qzxtayjdf/content/post_11075881.html"
+    },
+    {
+      "name": "瑞幸咖啡（深圳天文台店）｜深圳新闻网",
+      "url": "https://www.sznews.com/news/content/mb/2024-12/10/content_31385821.htm"
+    },
+    {
+      "name": "杨梅坑停车与周边配套｜深圳本地宝",
+      "url": "https://m.bendibao.com/show1000853.html"
+    },
+    {
+      "name": "杨梅坑海鲜餐厅地址与电话｜Trip.com",
+      "url": "https://my.trip.com/restaurant/china/shenzhen/detail/restaurant-33234852/"
+    },
+    {
+      "name": "7-11 便利店（新东路店）位置线索｜携程",
+      "url": "https://gs.ctrip.com/html5/you/article/detail/75726540.html"
+    },
+    {
+      "name": "鹿嘴运营公开资料｜深圳本地宝",
+      "url": "https://m.bendibao.com/show1000738.html"
+    },
+    {
+      "name": "南澳游客中心与穿梭巴士｜深圳新闻网",
+      "url": "https://www.sznews.com/news/content/2026-07/22/content_32128756.htm"
+    },
+    {
+      "name": "麦当劳（南澳月亮湾餐厅）｜大鹏新区政府在线",
+      "url": "http://www.dpxq.gov.cn/ztzl/yhyshj/yszx/content/post_10750099.html"
+    },
+    {
+      "name": "7-Eleven（海贝湾店）｜公开商户资料",
+      "url": "https://utravel.com.hk/news/detail/20106069/"
+    },
+    {
+      "name": "金浪海鲜全海景餐厅（海贝湾店）｜公开商户资料",
+      "url": "https://feng.ifeng.com/c/8wgVY5lwKor"
+    },
+    {
+      "name": "南澳月亮湾公共厕所｜地图资料",
+      "url": "https://sz.city8.com/life/86am6e70bl7jbcae39"
+    },
+    {
+      "name": "西涌麦当劳｜美团外卖",
+      "url": "https://h5.waimai.meituan.com/waimai/mindex/menu?initialLat=22.481683&initialLng=114.549168&poi_id_str=mvQQapXbXMzBMYdtyN6NxAI&source=shoplist"
+    },
+    {
+      "name": "西涌瑞幸｜美团外卖",
+      "url": "https://h5.waimai.meituan.com/waimai/mindex/menu?initialLat=22.481683&initialLng=114.549168&poi_id_str=1bpEKo9NCfWn9lCZ1TCqlgI&source=searchresult"
+    },
+    {
+      "name": "东涌 66 の茶｜美团外卖",
+      "url": "https://h5.waimai.meituan.com/waimai/mindex/menu?initialLat=22.492682&initialLng=114.573467&poi_id_str=Hqu0frcFUCeYDJ4JU-AsvgI&source=searchresult"
+    },
+    {
+      "name": "杨梅坑长顺海鲜｜高德地图",
+      "url": "https://www.amap.com/place/B0I197WQ4Z"
+    },
+    {
+      "name": "杨梅坑煲正点｜美团外卖",
+      "url": "https://h5.waimai.meituan.com/waimai/mindex/menu?initialLat=22.543564&initialLng=114.571092&poi_id_str=UmLot93mUbwMHHB8V8z_BAI&source=searchresult"
+    },
+    {
+      "name": "月亮湾麦当劳｜美团外卖",
+      "url": "https://h5.waimai.meituan.com/waimai/mindex/menu?initialLat=22.533965&initialLng=114.489065&poi_id_str=lL22He0ex-ZA_xvLRpywAgI&source=searchresult"
+    },
+    {
+      "name": "月亮湾 711 苫也办公楼店｜美团外卖",
+      "url": "https://cactivityapi-sc.waimai.meituan.com/h5/sub-trade/restaurant/restaurant?source=searchresult&poi_id_str=xq7PVK2BrZrWXCNozMvvoAI&initialLng=114.489065&initialLat=22.533965"
+    }
+  ]
+}
+

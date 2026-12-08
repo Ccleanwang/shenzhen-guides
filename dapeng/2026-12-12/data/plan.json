@@ -1,0 +1,425 @@
+{
+  "meta": {
+    "title": "大鹏半岛一日方案",
+    "imageSize": [
+      2100,
+      1516
+    ],
+    "attribution": "底图 © Esri World Topo Map（含 OpenStreetMap contributors 等）",
+    "colors": {
+      "common": "#344E5C",
+      "plan1": "#D86F45",
+      "plan2": "#16877D",
+      "access": "#66777D"
+    }
+  },
+  "routes": [
+    {
+      "id": "access",
+      "plan": "access",
+      "kind": "双向驾车示意",
+      "arrows": true,
+      "labelPosition": [
+        280.0,
+        265.5
+      ],
+      "label": "深圳市区方向",
+      "points": [
+        [
+          35.0,
+          265.5
+        ],
+        [
+          315.0,
+          265.5
+        ],
+        [
+          525.0,
+          227.5
+        ],
+        [
+          634.3,
+          129.2
+        ],
+        [
+          664.9,
+          305.3
+        ],
+        [
+          791.0,
+          447.4
+        ],
+        [
+          875.0,
+          599.1
+        ],
+        [
+          952.0,
+          758.3
+        ],
+        [
+          1063.6,
+          897.2
+        ]
+      ]
+    },
+    {
+      "id": "transfer",
+      "plan": "common",
+      "kind": "transfer",
+      "labelPosition": [
+        1596.0,
+        1061.4
+      ],
+      "label": "网约车约 30 分钟",
+      "points": [
+        [
+          1449.0,
+          1341.8
+        ],
+        [
+          1435.0,
+          1235.7
+        ],
+        [
+          1519.0,
+          1137.2
+        ],
+        [
+          1631.0,
+          1152.4
+        ],
+        [
+          1708.0,
+          1175.1
+        ],
+        [
+          1743.0,
+          1197.8
+        ]
+      ]
+    },
+    {
+      "id": "common",
+      "plan": "common",
+      "kind": "徒步示意",
+      "points": [
+        [
+          1743.0,
+          1197.8
+        ],
+        [
+          1739.8,
+          1241.3
+        ],
+        [
+          1687.0,
+          1273.6
+        ],
+        [
+          1638.0,
+          1311.5
+        ],
+        [
+          1590.4,
+          1303.9
+        ],
+        [
+          1533.0,
+          1326.6
+        ],
+        [
+          1449.0,
+          1341.8
+        ]
+      ]
+    },
+    {
+      "id": "plan1",
+      "plan": "plan1",
+      "kind": "行车及接驳示意",
+      "labelPosition": [
+        1820.0,
+        1023.5
+      ],
+      "points": [
+        [
+          1449.0,
+          1341.8
+        ],
+        [
+          1372.0,
+          1273.6
+        ],
+        [
+          1281.0,
+          1159.9
+        ],
+        [
+          1162.0,
+          1016.0
+        ],
+        [
+          1063.6,
+          897.2
+        ],
+        [
+          1246.0,
+          849.2
+        ],
+        [
+          1449.0,
+          841.7
+        ],
+        [
+          1656.7,
+          811.4
+        ],
+        [
+          1757.0,
+          803.8
+        ],
+        [
+          1862.0,
+          849.2
+        ],
+        [
+          1939.0,
+          905.3
+        ]
+      ]
+    },
+    {
+      "id": "plan2",
+      "plan": "plan2",
+      "kind": "行车及接驳示意",
+      "labelPosition": [
+        1148.0,
+        1175.1
+      ],
+      "points": [
+        [
+          1449.0,
+          1341.8
+        ],
+        [
+          1344.0,
+          1281.2
+        ],
+        [
+          1253.0,
+          1167.5
+        ],
+        [
+          1134.0,
+          1023.5
+        ],
+        [
+          1063.6,
+          897.2
+        ],
+        [
+          1047.9,
+          842.6
+        ]
+      ]
+    }
+  ],
+  "points": [
+    {
+      "id": "dongchong",
+      "number": "1",
+      "name": "东涌",
+      "plan": "common",
+      "position": [
+        1743.0,
+        1197.8
+      ],
+      "labelOffset": [
+        20,
+        -30
+      ],
+      "facts": [
+        "4 人从西涌 P7 同乘预约网约车到这里",
+        "确认入口和开放状态后开始穿越"
+      ],
+      "images": [
+        {
+          "src": "images/A3_official.jpg",
+          "caption": "东涌海岸｜大鹏新区政府在线"
+        },
+        {
+          "src": "images/A4_xhs_0.jpg",
+          "caption": "东西涌穿越实走素材｜小红书 @LevinLv"
+        }
+      ],
+      "sources": [
+        {
+          "name": "东西涌穿越线路管理答复",
+          "url": "https://www.dpxq.gov.cn/hdjlpt/detail?pid=3345885&via=pc"
+        },
+        {
+          "name": "东西涌穿越实走攻略",
+          "url": "https://www.xiaohongshu.com/explore/6b074a3c000000001c033b38"
+        }
+      ],
+      "duration": "起点准备约 15 分钟"
+    },
+    {
+      "id": "observatory",
+      "number": "2",
+      "name": "天文台",
+      "plan": "common",
+      "position": [
+        1590.4,
+        1303.9
+      ],
+      "labelOffset": [
+        18,
+        34
+      ],
+      "facts": [
+        "1 人凭上午场预约入内拍摄",
+        "其余 3 人在公共栈道或指定公共区等待"
+      ],
+      "images": [
+        {
+          "src": "images/A2_official.jpg",
+          "caption": "深圳天文台｜大鹏新区政府在线"
+        },
+        {
+          "src": "images/A2_xhs_0.jpg",
+          "caption": "天文台海景环线｜小红书 @夕烧"
+        }
+      ],
+      "sources": [
+        {
+          "name": "深圳市天文台参观预约须知",
+          "url": "https://weather.sz.gov.cn/mobile/qixiangfuwu/tianwenfuwu/yuyuexuzhi/index.html"
+        },
+        {
+          "name": "公共栈道与预约区说明",
+          "url": "https://weather.sz.gov.cn/mobile/hudongjiaoliu/zaixianfangtan/wangqihuigu/content/post_12696706.html"
+        }
+      ],
+      "duration": "内部参观约 45—60 分钟"
+    },
+    {
+      "id": "xichong",
+      "number": "3",
+      "name": "西涌",
+      "plan": "common",
+      "position": [
+        1449.0,
+        1341.8
+      ],
+      "labelOffset": [
+        -12,
+        36
+      ],
+      "facts": [
+        "回到 P7 取车、简餐和休整",
+        "按实际进度和下午开放条件选择方案"
+      ],
+      "images": [
+        {
+          "src": "images/A1_official.jpg",
+          "caption": "西涌沙滩｜大鹏新区政府在线"
+        },
+        {
+          "src": "images/A1_xhs_1.jpg",
+          "caption": "西涌 4 号沙滩与天文台｜小红书 @九月的玥"
+        }
+      ],
+      "sources": [
+        {
+          "name": "西涌停车公开信息",
+          "url": "https://m.bendibao.com/show1000807.html"
+        },
+        {
+          "name": "西涌沙滩官方介绍",
+          "url": "https://www.dpxq.gov.cn/ztzl/pyxsj/jplx/content/post_11637789.html"
+        }
+      ],
+      "duration": "简餐、休整约 45 分钟"
+    },
+    {
+      "id": "yangmeikeng",
+      "number": "一",
+      "name": "杨梅坑—鹿嘴",
+      "plan": "plan1",
+      "position": [
+        1656.7,
+        811.4
+      ],
+      "labelOffset": [
+        -8,
+        -38
+      ],
+      "facts": [
+        "车辆停杨梅坑 P1，再换接驳前往鹿嘴",
+        "优先观光车；当天确认可进也可返"
+      ],
+      "images": [
+        {
+          "src": "images/B1_official.jpg",
+          "caption": "东山鹿嘴｜大鹏新区政府在线"
+        },
+        {
+          "src": "images/B1_xhs_0.jpg",
+          "caption": "鹿嘴山庄实游素材｜小红书 @斑马森林Zebra"
+        }
+      ],
+      "sources": [
+        {
+          "name": "东山鹿嘴官方游览方式",
+          "url": "https://www.dpxq.gov.cn/ztzl/pyxsj/wzdp/zjd/content/post_11584518.html"
+        },
+        {
+          "name": "鹿嘴接驳公开信息",
+          "url": "https://m.bendibao.com/show1000738.html"
+        }
+      ],
+      "duration": "核心游览约 2 小时"
+    },
+    {
+      "id": "yueliangwan",
+      "number": "二",
+      "name": "月亮湾—海贝湾",
+      "plan": "plan2",
+      "position": [
+        1063.6,
+        897.2
+      ],
+      "labelOffset": [
+        20,
+        42
+      ],
+      "facts": [
+        "南澳一次停车，串联海贝湾与月亮湾",
+        "日落受天气影响；较晚抵达则直接晚餐"
+      ],
+      "images": [
+        {
+          "src": "images/C1_official.jpg",
+          "caption": "海贝湾｜大鹏新区政府在线"
+        },
+        {
+          "src": "images/C1_xhs_0.jpg",
+          "caption": "海贝湾日落素材｜小红书 @Stefanie"
+        }
+      ],
+      "sources": [
+        {
+          "name": "海贝湾官方介绍",
+          "url": "https://www.dpxq.gov.cn/ztzl/pyxsj/wzdp/zjd/content/post_11566976.html"
+        },
+        {
+          "name": "南澳度假区穿梭巴士报道",
+          "url": "https://www.sznews.com/news/content/2026-07/22/content_32128756.htm"
+        }
+      ],
+      "duration": "游览约 1.5—2 小时"
+    }
+  ]
+}
